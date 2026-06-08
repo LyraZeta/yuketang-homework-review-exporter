@@ -1,9 +1,14 @@
 // ==UserScript==
-// @name         雨课堂作业考试复习汇总导出 PDF
-// @namespace    https://local.codex/yuketang-review-exporter
-// @version      0.2.16
-// @description  在雨课堂网页端读取当前账号可见的作业/测试/考试内容，支持 AI 学习空间 iframe 题目页，汇总为复习文档，并通过浏览器打印保存为 PDF。
-// @author       Codex
+// @name         Rain Classroom/Yuketang Review Exporter
+// @name:zh-CN   雨课堂作业考试复习汇总导出 PDF
+// @namespace    https://github.com/LyraZeta/yuketang-homework-review-exporter
+// @version      0.2.17
+// @description  Export visible Rain Classroom/Yuketang homework, quizzes, and exam result pages to HTML/PDF for personal review.
+// @description:zh-CN 在雨课堂网页端读取当前账号可见的作业/测试/考试内容，支持 AI 学习空间 iframe 题目页，汇总为复习文档，并通过浏览器打印保存为 PDF。
+// @author       LyraZeta
+// @license      MIT
+// @supportURL   https://github.com/LyraZeta/yuketang-homework-review-exporter/issues
+// @homepageURL  https://github.com/LyraZeta/yuketang-homework-review-exporter
 // @match        http://*.yuketang.cn/*
 // @match        https://*.yuketang.cn/*
 // @match        http://*.yuketang.com.cn/*
@@ -25,7 +30,7 @@
   const STORAGE_KEY = "codex:yuketang-review-exporter:v1";
   const PANEL_ID = "ykt-review-exporter-panel";
   const DEFAULT_DELAY = 900;
-  const SCRIPT_VERSION = "0.2.16";
+  const SCRIPT_VERSION = "0.2.17";
 
   const activityKeywords = [
     "作业",
