@@ -1,0 +1,8 @@
+work/
+outputs/
+*.html
+*.pdf
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
